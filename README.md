@@ -56,6 +56,6 @@ All numbers below come from running the notebook on 2026-12-08 (7,043 customers;
 - `WA_Fn-UseC_-Telco-Customer-Churn.csv` — original dataset (already in this folder)
 - Charts are embedded in the notebook's outputs (churn by contract / internet / payment, and tenure histogram) — open the notebook on GitHub to see them
 
-## Next step
+## Portfolio
 
-Add this project to my GitHub profile alongside Bank Customer Churn Prediction, and link it from LinkedIn.
+This is one of two featured projects on my GitHub profile, alongside Bank Customer Churn Prediction: https://github.com/vanajachinchumari-ship-it
