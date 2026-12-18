@@ -5,7 +5,7 @@
 Which customers are leaving, and why? This project analyses Telco customer churn to find the groups most at risk and suggest concrete retention actions.
 
 - **Author:** Chinchumari Vanaja — B.Tech (Computer Science), aspiring Data Analyst
-- **LinkedIn:** https://www.linkedin.com/in/chinchumari-vanaja
+- **LinkedIn:** https://www.linkedin.com/in/chinchumari-vanaja-1a774834a
 - **GitHub:** https://github.com/vanajachinchumari-ship-it
 
 ## Dataset
@@ -61,4 +61,4 @@ All numbers below come from running the notebook on 2026-12-08 (7,043 customers;
 This is one of two featured projects on my GitHub profile, alongside Bank Customer Churn Prediction: https://github.com/vanajachinchumari-ship-it
 
 - **Author:** Chinchumari Vanaja — B.Tech (Computer Science), aspiring Data Analyst, based in Hyderabad, Telangana
-- **LinkedIn:** https://www.linkedin.com/in/chinchumari-vanaja
+- **LinkedIn:** https://www.linkedin.com/in/chinchumari-vanaja-1a774834a
